@@ -1,2 +1,2 @@
 Benchmark only
-[Innosparx/Benchmark/Framework.Benchmark/BenchmarkItem.cs](Link to bechmark)
+[link to bechmark](https://github.com/anwarjaved/Innosparx/wiki/Benchmark/_edit)
